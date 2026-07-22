@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { useLenis } from './hooks/useLenis';
 import { PageBackground } from './components/atoms/PageBackground';
 import { ScrollProgressBar } from './components/molecules/ScrollProgressBar';
@@ -60,6 +61,7 @@ export default function App() {
       {activeUC && (
         <PlanModal uc={activeUC} onClose={() => setActiveUC(null)} />
       )}
+      <Analytics />
     </>
   );
 }
